@@ -1,2 +1,1 @@
 # lab-agile-planning
-Coursera
